@@ -1,7 +1,7 @@
 # Adrius
 
 A C++20 header-only library for Diophantine approximation.
-MIT license — InGenifold Research LLC.
+MIT license
 
 ## Algorithms
 
